@@ -1,0 +1,32 @@
+nav{
+    background-color:pink;
+    text-align: center;
+}
+li{
+    display: inline-block;
+    
+}
+.one{
+    border-color: black;
+    border-width: 2px;
+    border-style: dashed;
+    margin: 20px;
+    text-align: center;
+    display: inline-block;
+}
+.product{
+    text-align: center;
+    margin: 20%;
+    font-family: 'Times New Roman', Times, serif;
+}
+h2{
+    color: goldenrod;
+}
+.one:hover{
+    background-color: pink;
+    cursor: pointer;
+    color: wheat;
+}
+section{
+    text-align: center;
+}

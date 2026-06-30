@@ -1,0 +1,61 @@
+nav{
+    background-color: black;
+    color: white;
+    text-align: center;
+}
+li{
+    display: inline;
+    padding-left: 20px;
+    color: grey;
+}
+h1{
+    padding-left: 30px;
+}
+li:hover{
+    color: white;
+    cursor: pointer;
+}
+.one{
+    border-color: black;
+    border-width: 2px;
+    border-style: solid;
+    display: inline-block;
+}
+.product{
+    padding: 20px;
+    text-align: center;
+
+}
+h3{
+    background-color: black;
+    color: white;
+    border-color: black;
+    display: inline;
+}
+h6{
+    font-family: sans-serif;
+    color: white;
+    background-color: bisque;
+
+}
+.contact{
+    background-color: black;
+    color: white;
+    text-align: center;
+
+}
+table{
+    padding-left:45% ;
+}
+.send{
+    background-color: yellow;
+    text-align: center;
+    margin: 100px;
+    color: black;
+    margin-top:80;    
+}
+.one:hover{
+    background-color: black;
+    cursor: pointer;
+    color:yellow;
+}

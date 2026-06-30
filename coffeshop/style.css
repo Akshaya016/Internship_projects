@@ -1,0 +1,72 @@
+.one{
+    display: inline-block;
+    padding-left: 15%;
+    margin-top: 5%;
+}
+.two{
+    display: inline-block;
+    padding-left: 15%;
+}
+.header{
+    color: pink;
+    text-align: center;
+    font-family: 'Times New Roman', Times, serif;
+}
+h2{
+   border-color: black;
+   border-style: solid;
+   border-width: 2px;
+   text-align: center;
+   display: inline;
+}
+h4{
+  text-align: center;
+  color: brown;
+  
+  border-radius:2px ;
+  border-color: black;
+
+  background-color:beige;
+  background-position: center;
+  
+}
+.menubar{
+    background-color:rgb(222, 199, 168);
+ 
+}
+img{
+    clip-path: circle(50% at 50% 50%);
+}
+h3{
+    padding-left: 25%;
+}
+.three{
+background-color:papayawhip;
+border-radius: 10%;
+border-color: bisque;
+ display: inline-block;
+ margin: 10%;
+ padding: 2%;
+
+}
+pre{
+    text-align: center;
+    font-size: large;
+    font-family: fantasy;
+
+}
+.four{
+    display: inline-block;
+}
+
+p{
+    padding-left: 5%;
+}
+.six{
+    background-color:papayawhip;
+border-radius: 10%;
+border-color: bisque;
+ display: inline-block;
+ margin:10%;
+ padding: 2%;
+}
